@@ -6,7 +6,7 @@ This project demonstrates a Smart Home IoT Network designed and simulated using 
 
 ## Project Screenshot
 
-![Smart Home IoT Network Topology]\(./ss.png)
+![Smart Home IoT Network Topology](ss.png)
 
 ## Objectives
 
@@ -18,16 +18,16 @@ This project demonstrates a Smart Home IoT Network designed and simulated using 
 
 ## Network Components
 
-| Device                 | Purpose                         |
-| ---------------------- | ------------------------------- |
-| Cisco 2960-24TT Switch | Connects wired network devices  |
-| Wireless Access Point  | Provides wireless connectivity  |
-| Server                 | Represents a network server     |
-| PC                     | Represents a client workstation |
-| IoT Fan                | Smart home automation device    |
-| IoT Light              | Smart lighting device           |
-| Garage Door            | Smart garage automation         |
-| IoT Appliance          | Connected household appliance   |
+| Device | Purpose |
+|---|---|
+| Cisco 2960-24TT Switch | Connects wired network devices |
+| Wireless Access Point | Provides wireless connectivity |
+| Server | Represents a network server |
+| PC | Represents a client workstation |
+| IoT Fan | Smart home automation device |
+| IoT Light | Smart lighting device |
+| Garage Door | Smart garage automation |
+| IoT Appliance | Connected household appliance |
 
 ## Network Architecture
 
@@ -64,12 +64,9 @@ This topology demonstrates the integration of wired networking, wireless connect
 
 ## Project Information
 
-| Category        | Details                           |
-| --------------- | --------------------------------- |
-| Project Name    | Smart Home IoT Network Simulation |
-| Project Type    | Networking & IoT Simulation       |
-| Simulation Tool | Cisco Packet Tracer               |
-| Domain          | Computer Networking               |
-| Repository      | GitHub                            |
-
-
+| Category | Details |
+|---|---|
+| Project Name | Smart Home IoT Network Simulation |
+| Project Type | Networking & IoT Simulation |
+| Simulation Tool | Cisco Packet Tracer |
+| Domain | Computer Networking |
