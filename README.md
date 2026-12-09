@@ -6,65 +6,70 @@ This project demonstrates a Smart Home IoT Network designed and simulated using 
 
 ## Project Screenshot
 
-<!-- Replace the placeholder below with your screenshot filename or image URL -->
-
-![Smart Home IoT Network Topology]("C:\Users\Lenovo\Downloads\Smart-Home-IoT-Network-Simulation\ss.png")
+![Smart Home IoT Network Topology]\(./ss.png)
 
 ## Objectives
 
 - Design a basic smart home network topology.
 - Understand wired and wireless network connectivity.
-- Explore network switching and access point functionality.
+- Explore network switching and wireless access point functionality.
 - Integrate IoT devices into a connected network.
 - Understand basic client-server network architecture.
 
 ## Network Components
 
-| Device | Purpose |
-|---|---|
-| Cisco 2960-24TT Switch | Connects wired network devices |
-| Wireless Access Point | Provides wireless connectivity |
-| Server | Represents a network server |
-| PC | Represents a client workstation |
-| IoT Fan | Smart home automation device |
-| IoT Light | Smart lighting device |
-| Garage Door | Smart garage automation |
-| IoT Appliance | Connected household appliance |
+| Device                 | Purpose                         |
+| ---------------------- | ------------------------------- |
+| Cisco 2960-24TT Switch | Connects wired network devices  |
+| Wireless Access Point  | Provides wireless connectivity  |
+| Server                 | Represents a network server     |
+| PC                     | Represents a client workstation |
+| IoT Fan                | Smart home automation device    |
+| IoT Light              | Smart lighting device           |
+| Garage Door            | Smart garage automation         |
+| IoT Appliance          | Connected household appliance   |
 
 ## Network Architecture
 
-The network consists of a central switch connected to a server, a PC, and a wireless access point. The access point provides wireless connectivity to multiple IoT devices.
+The network uses a central Cisco 2960-24TT switch connected to a server, a PC, and a wireless access point.
+
+The wireless access point connects multiple IoT devices, including a smart fan, light, garage door, and household appliance.
+
+This topology demonstrates the integration of wired networking, wireless connectivity, and IoT devices within a smart home environment.
 
 ## Tools & Technologies
 
 - Cisco Packet Tracer
 - Computer Networking Fundamentals
 - Wireless Networking
-- IoT Networking
+- Internet of Things (IoT)
 - Network Topology Design
 
-## How to Open the Project
+## Key Learning Outcomes
+
+- Understanding basic network topology design.
+- Familiarity with switches and wireless access points.
+- Understanding wired and wireless network connections.
+- Exploring IoT device integration.
+- Developing practical networking knowledge through simulation.
+
+## How to Run the Project
 
 1. Install Cisco Packet Tracer.
-2. Download the `.pkt` project file from this repository.
-3. Open Cisco Packet Tracer.
-4. Select **File → Open**.
-5. Choose `Smart-Home-IoT-Network-Simulation.pkt`.
-
-## Learning Outcomes
-
-- Understanding basic network topology.
-- Familiarity with switches and wireless access points.
-- Understanding wired and wireless device connections.
-- Exploring IoT integration in a network.
-- Developing practical networking knowledge through simulation.
+2. Clone or download this repository.
+3. Locate the `.pkt` project file.
+4. Open Cisco Packet Tracer.
+5. Select **File → Open**.
+6. Open `Smart-Home-IoT-Network-Simulation.pkt`.
 
 ## Project Information
 
-- **Project Type:** Networking & IoT Simulation
-- **Platform:** Cisco Packet Tracer
-- **Category:** Computer Networking
+| Category        | Details                           |
+| --------------- | --------------------------------- |
+| Project Name    | Smart Home IoT Network Simulation |
+| Project Type    | Networking & IoT Simulation       |
+| Simulation Tool | Cisco Packet Tracer               |
+| Domain          | Computer Networking               |
+| Repository      | GitHub                            |
 
----
 
-*This project is an educational network simulation and does not represent a production banking or enterprise network.*
